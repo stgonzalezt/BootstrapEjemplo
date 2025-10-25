@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videojuegos y Futuro</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-dark text-white">
+
+  <!-- Menú de navegación con logo -->
+  <nav class="navbar navbar-expand-lg bg-primary fixed-top shadow">
+    <div class="container">
+      <!-- Logo + Nombre del sitio -->
+      <a class="navbar-brand d-flex align-items-center" href="#inicio">
+        <img src="img/logo.png" alt="Logo" width="40" height="40" class="d-inline-block align-text-top me-2">
+        <span class="fw-bold text-warning"> Videojuegos y Futuro</span>
+      </a>
+
+      <!-- Botón hamburguesa para móviles -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Enlaces de navegación -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#inicio">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#info">Juegos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#futuro">Futuro</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#sobre-nosotros">Sobre Nosotros</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sección de inicio con ID agregado -->
+  <header id="inicio" class="bg-dark text-white vh-100">
+    <div class="container-fluid h-100">
+      <div class="row h-100">
+        <!-- Texto a la izquierda -->
+        <div class="col-md-6 d-flex flex-column justify-content-center align-items-center align-items-md-start p-5">
+          <h1 class="fw-bold">Videojuegos y Futuro</h1>
+          <p class="lead">Descubre cómo la tecnología está transformando el mundo gamer</p>
+          <a href="#info" class="btn btn-warning btn-lg rounded-pill mt-3">Explorar</a>
+        </div>
+
+        <!-- Imagen a la derecha -->
+        <div class="col-md-6 d-none d-md-block p-0">
+          <img src="img/imagen1.jpg" alt="Videojuegos Futuro" 
+               class="w-100 h-100" 
+               style="object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sección principal-->
+  <section class="vh-100 d-flex align-items-center bg-dark text-white" id="info">
+    <div class="container text-center">
+      <!-- Texto -->
+      <div class="mb-5">
+        <h2 class="fw-bold text-warning mb-3">Minecraft, Roblox y Fortnite</h2>
+        <p class="lead mx-auto" style="max-width: 700px;">
+          Los videojuegos más populares no solo entretienen, también son espacios de creación, 
+          economía virtual y aprendizaje. En el futuro, se integrarán con realidad virtual 
+          y metaversos más inmersivos.
+        </p>
+      </div>
+
+      <!-- Fila de imágenes -->
+      <div class="row g-4 justify-content-center">
+        <div class="col-12 col-md-4 d-flex justify-content-center">
+          <img src="img/imagen2.jpg" class="img-fluid rounded shadow" alt="Minecraft">
+        </div>
+        <div class="col-12 col-md-4 d-flex justify-content-center">
+          <img src="img/imagen3.jpg" class="img-fluid rounded shadow" alt="Roblox">
+        </div>
+        <div class="col-12 col-md-4 d-flex justify-content-center">
+          <img src="img/imagen4.jpg" class="img-fluid rounded shadow" alt="Fortnite">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tarjetas de videojuegos, pantalla completa -->
+  <section class="vh-100 d-flex align-items-center bg-dark text-white" id="juegos">
+    <div class="container">
+      <h2 class="text-center mb-5">Juegos que marcan el futuro</h2>
+      
+      <div class="row g-4 justify-content-center">
+        <!-- Tarjeta Roblox -->
+        <div class="col-12 col-md-4 d-flex">
+          <div class="card bg-secondary text-white shadow flex-fill">
+            <img src="img/imagen5.jpg" class="card-img-top p-3" alt="Roblox Logo">
+            <div class="card-body">
+              <h5 class="card-title">Roblox</h5>
+              <p class="card-text">Una plataforma de creación donde los jugadores diseñan sus propios mundos y economías digitales.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta Fortnite -->
+        <div class="col-12 col-md-4 d-flex">
+          <div class="card bg-secondary text-white shadow flex-fill">
+            <img src="img/imagen6.jpg" class="card-img-top" alt="Fortnite">
+            <div class="card-body">
+              <h5 class="card-title">Fortnite</h5>
+              <p class="card-text">Más que un juego de batalla, es un espacio social con conciertos virtuales y eventos globales.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta Minecraft -->
+        <div class="col-12 col-md-4 d-flex">
+          <div class="card bg-secondary text-white shadow flex-fill">
+            <img src="img/imagen7.jpg" class="card-img-top" alt="Minecraft">
+            <div class="card-body">
+              <h5 class="card-title">Minecraft</h5>
+              <p class="card-text">Un universo infinito donde los jugadores construyen, aprenden y exploran en mundos pixelados.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Futuro -->
+  <section class="vh-100 d-flex align-items-center bg-dark text-white" id="futuro">
+    <div class="container-fluid h-100">
+      <div class="row h-100">
+
+        <!-- Imagen a la izquierda -->
+        <div class="col-md-6 d-none d-md-flex p-0">
+          <img src="img/imagen8.jpg" class="w-100 h-100" style="object-fit: cover;" alt="VR Gaming">
+        </div>
+
+        <!-- Texto a la derecha -->
+        <div class="col-12 col-md-6 d-flex flex-column justify-content-center align-items-center align-items-md-start p-5">
+          <h2 class="fw-bold text-info mb-3 text-center text-md-start">Tecnología y el futuro gamer</h2>
+          <p class="lead text-center text-md-start">
+              La realidad virtual, la inteligencia artificial y la computación en la nube están transformando por completo la manera en que interactuamos con los videojuegos. 
+              Las experiencias de juego serán cada vez más inmersivas, permitiendo a los jugadores explorar mundos virtuales con un nivel de realismo impresionante. 
+          </p>
+          <p class="lead text-center text-md-start">
+              La integración de tecnologías emergentes permitirá crear entornos educativos dentro de los juegos, fomentar la colaboración global y generar economías digitales propias. 
+              En el futuro, los videojuegos no solo serán entretenimiento, sino también herramientas de aprendizaje, creatividad y conexión social, redefiniendo la industria del entretenimiento y la manera en que vivimos la tecnología.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Sobre Nosotros, imagen ocupa todo el alto -->
+  <section class="vh-100 d-flex align-items-center bg-dark text-white" id="sobre-nosotros">
+    <div class="container-fluid h-100">
+      <div class="row h-100">
+
+        <!-- Texto (columna izquierda) -->
+        <div class="col-12 col-md-6 d-flex flex-column justify-content-center p-5">
+          <h2 class="fw-bold text-warning mb-3">Nuestra Misión</h2>
+          <p class="lead mb-4">
+            Inspirar a jugadores y desarrolladores a explorar nuevas tecnologías y a crear experiencias únicas en el mundo digital.
+          </p>
+
+          <h2 class="fw-bold text-warning mb-3">Nuestro Equipo</h2>
+          <p class="lead mb-4">
+            Un grupo multidisciplinario de apasionados por la tecnología, el diseño y los videojuegos, comprometidos con la innovación.
+          </p>
+
+          <h2 class="fw-bold text-warning mb-3">Nuestra Visión</h2>
+          <p class="lead">
+            Transformar la manera de aprender y jugar a través de experiencias digitales inmersivas y colaborativas, conectando personas y creatividad.
+          </p>
+        </div>
+
+        <!-- Imagen (columna derecha) -->
+        <div class="col-12 col-md-6 p-0 h-100">
+          <img src="img/imagen9.jpg" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="Sobre Nosotros">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="bg-primary text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2025 Videojuegos y Futuro - Ejemplo educativo con Bootstrap</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- JavaScript personalizado -->
+  <script src="main.js"></script>
+</body>
+</html>
